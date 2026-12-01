@@ -1,125 +1,69 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#08150d" />
-    <title>FOOTBALL FC — Dream League</title>
-    <meta name="description" content="The official home of FOOTBALL FC." />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <header class="nav-wrap">
-      <nav class="nav container" aria-label="Main navigation">
-        <a class="brand" href="#top" aria-label="FOOTBALL FC home">
-          <span class="crest"><span>F</span></span>
-          <span class="brand-name">FOOTBALL <b>FC</b></span>
-        </a>
-        <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
-        <div class="nav-links" id="nav-links">
-          <a class="active" href="#top">Home</a>
-          <a href="#matches">Matches</a>
-          <a href="#squad">Squad</a>
-          <a href="#news">News</a>
-        </div>
-        <a class="ticket-button" href="#matches">Tickets <span>↗</span></a>
-      </nav>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07130f">
+  <meta name="description" content="A fast, playable arcade football game. Take on the rival, score goals, and win the cup.">
+  <title>FOOTBALL FC — Arcade Cup</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Football FC home"><span class="crest">F</span><span>FOOTBALL <b>FC</b></span></a>
+      <div class="league-tag"><span class="live-dot"></span> ARCADE CUP <span class="season">· SEASON 01</span></div>
+      <button class="sound-button" id="sound-button" type="button" aria-pressed="false" aria-label="Turn sound on">♫ <span>Sound off</span></button>
     </header>
 
-    <main id="top">
-      <section class="hero">
-        <div class="hero-glow"></div>
-        <div class="pitch-lines" aria-hidden="true"><span></span><span></span></div>
-        <div class="container hero-grid">
-          <div class="hero-copy">
-            <p class="eyebrow"><span></span> 2026 / 27 Season</p>
-            <h1>THIS IS<br /><em>FOOTBALL.</em></h1>
-            <p class="hero-lede">Built for the badge. Driven by the supporters. Every pass, tackle and goal — together.</p>
-            <div class="hero-actions">
-              <a class="primary-button" href="#matches">Next match <span>→</span></a>
-              <a class="text-button" href="#squad">Meet the squad <span>↗</span></a>
-            </div>
-          </div>
-
-          <div class="hero-player" aria-label="Football player illustration">
-            <div class="number">10</div>
-            <div class="player-head"></div>
-            <div class="player-body"><div class="shirt-mark">F</div></div>
-            <div class="arm arm-left"></div>
-            <div class="arm arm-right"></div>
-            <div class="leg leg-left"></div>
-            <div class="leg leg-right"></div>
-            <div class="ball"></div>
-          </div>
-        </div>
-        <div class="hero-stat">
-          <span>Next up</span>
-          <strong>HOME</strong>
-          <p>Sat 05 Dec · 15:00</p>
-        </div>
-      </section>
-
-      <section class="match-strip" id="matches">
-        <div class="container match-grid">
-          <div class="match-status"><span class="live-dot"></span><small>Next match</small></div>
-          <div class="club-team"><div class="mini-crest">F</div><div><small>HOME</small><strong>FOOTBALL FC</strong></div></div>
-          <div class="score-box"><small>League Matchday 16</small><strong>15:00</strong><span>Dec 05</span></div>
-          <div class="club-team away"><div><small>AWAY</small><strong>UNITED AC</strong></div><div class="mini-crest gold">U</div></div>
-          <a class="match-button" href="#">Match centre <span>→</span></a>
-        </div>
-      </section>
-
-      <section class="section squad-section" id="squad">
-        <div class="container">
-          <div class="section-heading">
-            <div><p class="eyebrow dark"><span></span> The team</p><h2>FIRST TEAM</h2></div>
-            <a class="outline-button" href="#">View full squad <span>→</span></a>
-          </div>
-          <div class="squad-grid">
-            <article class="player-card featured">
-              <div class="card-number">10</div><div class="position">Forward</div>
-              <div class="portrait portrait-one"><span>10</span></div>
-              <div class="player-info"><h3>Alex <b>Rivers</b></h3><p>Captain</p></div>
-            </article>
-            <article class="player-card">
-              <div class="card-number">8</div><div class="position">Midfielder</div>
-              <div class="portrait portrait-two"><span>8</span></div>
-              <div class="player-info"><h3>Leo <b>Martinez</b></h3><p>Midfielder</p></div>
-            </article>
-            <article class="player-card">
-              <div class="card-number">1</div><div class="position">Goalkeeper</div>
-              <div class="portrait portrait-three"><span>1</span></div>
-              <div class="player-info"><h3>Noah <b>Stone</b></h3><p>Goalkeeper</p></div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section news-section" id="news">
-        <div class="container">
-          <div class="section-heading">
-            <div><p class="eyebrow dark"><span></span> Latest</p><h2>CLUB NEWS</h2></div>
-            <a class="outline-button" href="#">All news <span>→</span></a>
-          </div>
-          <div class="news-grid">
-            <article class="news-card large"><div class="news-image stadium"><div class="stadium-lines"></div></div><div class="news-content"><p>Club · 2 days ago</p><h3>Matchday preview: the home faithful return</h3><a href="#" aria-label="Read matchday preview">↗</a></div></article>
-            <article class="news-card"><div class="news-image training"></div><div class="news-content"><p>Training · 4 days ago</p><h3>Inside training ahead of the weekend</h3><a href="#" aria-label="Read training report">↗</a></div></article>
-            <article class="news-card"><div class="news-image interview"><div class="quote-mark">“</div></div><div class="news-content"><p>Interview · 1 week ago</p><h3>Rivers: “We play for every supporter”</h3><a href="#" aria-label="Read interview">↗</a></div></article>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer>
-      <div class="container footer-grid">
-        <a class="brand footer-brand" href="#top"><span class="crest"><span>F</span></span><span class="brand-name">FOOTBALL <b>FC</b></span></a>
-        <p>Built for the badge.</p>
-        <div class="socials"><a href="#" aria-label="Instagram">ig</a><a href="#" aria-label="YouTube">yt</a><a href="#" aria-label="TikTok">tk</a></div>
+    <section class="game-area" aria-label="Football game">
+      <div class="scoreboard" aria-live="polite">
+        <div class="team-score home-score"><span class="team-mark">F</span><span class="team-name">FOOTBALL FC</span><strong id="home-score">0</strong></div>
+        <div class="match-clock"><span>FINAL</span><strong id="clock">01:30</strong><small id="period">KICK OFF</small></div>
+        <div class="team-score away-score"><strong id="away-score">0</strong><span class="team-name">RIVALS FC</span><span class="team-mark rival-mark">R</span></div>
       </div>
-    </footer>
-    <script src="script.js"></script>
-  </body>
+      <div class="canvas-wrap">
+        <canvas id="pitch" width="1000" height="600" role="img" aria-label="Football pitch. Use WASD or arrow keys to move and space to shoot."></canvas>
+        <div class="game-overlay" id="overlay">
+          <div class="overlay-card">
+            <div class="overlay-kicker"><span>⚽</span> YOUR MOMENT</div>
+            <h1 id="overlay-title">TAKE THE<br><em>SHOT.</em></h1>
+            <p id="overlay-copy">One pitch. One opponent. Make every touch count.</p>
+            <button class="play-button" id="play-button" type="button">KICK OFF <span>→</span></button>
+            <div class="keyboard-hint"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> MOVE <i>·</i> <kbd>SPACE</kbd> SHOOT</div>
+          </div>
+        </div>
+        <div class="goal-flash" id="goal-flash" aria-live="assertive"></div>
+        <button class="pause-button" id="pause-button" type="button" aria-label="Pause game" hidden>Ⅱ</button>
+      </div>
+      <div class="game-footer">
+        <div class="legend"><span class="legend-dot blue"></span> YOU <span class="legend-separator">/</span> <span class="legend-dot red"></span> RIVAL</div>
+        <p>FIRST TO THE FINAL WHISTLE WINS</p>
+        <button id="restart-button" type="button">↻ <span>Restart</span></button>
+      </div>
+    </section>
+
+    <section class="help-row" aria-label="How to play">
+      <div><span class="help-icon">⌨</span><p><strong>MOVE</strong><br>WASD or arrow keys</p></div>
+      <div><span class="help-icon">⤴</span><p><strong>SHOOT</strong><br>Spacebar near the ball</p></div>
+      <div><span class="help-icon">⇧</span><p><strong>SPRINT</strong><br>Hold Shift to move faster</p></div>
+      <div class="tip"><span>PRO TIP</span><p>Line up your player with the ball to aim your shot.</p></div>
+    </section>
+    <footer><span>FOOTBALL FC</span><span>BUILT FOR THE BADGE. MADE FOR THE PLAY.</span><span>© 2026</span></footer>
+  </main>
+
+  <div class="mobile-controls" aria-label="Touch controls">
+    <div class="d-pad" aria-label="Move player">
+      <button type="button" data-key="up" aria-label="Move up">▲</button>
+      <button type="button" data-key="left" aria-label="Move left">◀</button>
+      <button type="button" data-key="down" aria-label="Move down">▼</button>
+      <button type="button" data-key="right" aria-label="Move right">▶</button>
+    </div>
+    <button class="mobile-kick" id="mobile-kick" type="button" aria-label="Shoot">SHOOT</button>
+  </div>
+  <script src="script.js"></script>
+</body>
 </html>
